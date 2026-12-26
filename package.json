@@ -1,0 +1,23 @@
+{
+  "name": "mcp-firewall",
+  "version": "1.0.0",
+  "description": "A local stdio MCP multiplexer with lazy tool search, role policies and output redaction.",
+  "author": "Cody Wong (lazyboy1234)",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "mcp-firewall": "./bin/mcp-firewall.mjs" },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.mts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": ["bin", "src", "bench", "assets", "examples"],
+  "scripts": {
+    "test": "node --test",
+    "check": "node bin/mcp-firewall.mjs check --config examples/firewall.yaml",
+    "bench": "node bench/token_savings.mjs"
+  },
+  "keywords": ["mcp", "stdio", "agent", "firewall", "json-rpc"]
+}

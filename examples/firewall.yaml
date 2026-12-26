@@ -1,0 +1,22 @@
+# No executables, secrets, disk writes or network access.
+servers:
+  notes:
+    mock: notes
+  tasks:
+    mock: tasks
+
+roles:
+  read_only:
+    allow: ["*.list", "notes.read"]
+  builder:
+    allow: ["notes.*", "tasks.*"]
+    deny: ["tasks.complete"]
+    pathJail: "."
+    blockCommands:
+      - "git push"
+    rateLimit:
+      max: 30
+      windowMs: 60000
+  qa:
+    allow: ["notes.read", "tasks.*"]
+    deny: ["notes.write"]

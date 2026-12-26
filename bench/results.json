@@ -1,0 +1,18 @@
+{
+  "servers": 8,
+  "encoding": "o200k_base",
+  "eager": {
+    "tools": 120,
+    "bytes": 30064,
+    "estimatedTokens": 7516,
+    "tokens": 6603
+  },
+  "lazy": {
+    "tools": 2,
+    "bytes": 625,
+    "estimatedTokens": 157,
+    "tokens": 143
+  },
+  "savedTokens": 6460,
+  "savingsPercent": 97.83
+}

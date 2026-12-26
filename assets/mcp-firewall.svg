@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510" role="img" aria-labelledby="title desc">
+  <title id="title">mcp-firewall local architecture</title>
+  <desc id="desc">The client sees two tools. Search ranks permitted schemas from the local catalog. Invoke checks the pinned role, arguments and rate before routing to a stdio server. All tool results return through redaction.</desc>
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#294052"/>
+    </pattern>
+    <marker id="green" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#5fe4c1"/>
+    </marker>
+    <marker id="blue" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0 0 10 6 0 12Z" fill="#b9b2ff"/>
+    </marker>
+    <style>
+      text {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #f3f8ff}
+      .label {font-size: 13px; font-weight: 700; letter-spacing: 1.7px; fill: #afc5d6}
+      .mono {font-family: "SFMono-Regular", Consolas, monospace; font-size: 17px; fill: #77efd0}
+      .title {font-size: 21px; font-weight: 700}
+      .detail {font-size: 16px; fill: #c3d4e2}
+      .card {fill: #152537; stroke: #3b5268; stroke-width: 1.3}
+      .route {stroke: #5fe4c1; marker-end: url(#green); stroke-width: 2; fill: none}
+      .reply {stroke: #b9b2ff; marker-end: url(#blue); stroke-width: 2; fill: none}
+    </style>
+  </defs>
+  <rect width="1120" height="510" rx="20" fill="#0c1725"/>
+  <rect width="1120" height="510" rx="20" fill="url(#grid)"/>
+  <rect x="301" y="32" width="514" height="445" rx="20" fill="#102333" stroke="#396052" stroke-width="1.5"/>
+  <path d="M338 59 352 64V75Q352 86 338 92Q324 86 324 75V64Z" fill="#173e3c" stroke="#5fe4c1" stroke-width="2"/>
+  <path d="m331 74 5 5 9-10" fill="none" stroke="#5fe4c1" stroke-width="2.3"/>
+  <text x="367" y="83" font-size="26" font-weight="700">mcp-firewall</text>
+  <text x="789" y="80" text-anchor="end" class="label">LOCAL PROCESS</text>
+  <text x="31" y="82" class="label">MCP CLIENT</text>
+  <text x="880" y="82" class="label">UPSTREAMS</text>
+  <rect x="30" y="111" width="210" height="339" rx="14" class="card"/>
+  <rect x="50" y="132" width="34" height="28" rx="5" fill="none" stroke="#afc5d6" stroke-width="2"/>
+  <path d="m57 140 6 6-6 6m9-1h10" fill="none" stroke="#afc5d6" stroke-width="2"/>
+  <text x="96" y="153" class="title">Agent</text>
+  <text x="50" y="187" class="detail">Two tools in context</text>
+  <path d="M50 205H220M50 353H220" stroke="#3b5268"/>
+  <text x="50" y="237" class="mono">mcp_search</text>
+  <text x="50" y="263" class="detail">query, limit</text>
+  <text x="50" y="304" class="mono">mcp_invoke</text>
+  <text x="50" y="330" class="detail">tool, arguments</text>
+  <text x="50" y="393" class="title">Response</text>
+  <text x="50" y="421" class="detail">Matches or result</text>
+  <rect x="326" y="111" width="464" height="97" rx="12" class="card"/>
+  <text x="348" y="147" class="title">Tool registry</text>
+  <text x="348" y="178" class="detail">Cache catalogs, filter by role, rank matches</text>
+  <rect x="326" y="231" width="464" height="97" rx="12" class="card"/>
+  <text x="348" y="269" class="title">Policy engine</text>
+  <text x="348" y="299" class="detail">Check access, paths, commands and quota</text>
+  <rect x="326" y="359" width="464" height="91" rx="12" fill="#222a47" stroke="#69689f"/>
+  <text x="348" y="394" class="title">Output redactor</text>
+  <text x="348" y="423" class="detail">Mask credentials and home directories</text>
+  <rect x="880" y="111" width="210" height="339" rx="14" class="card"/>
+  <text x="900" y="151" class="title">MCP servers</text>
+  <text x="900" y="180" class="detail">stdio · JSON-RPC</text>
+  <g fill="#0f1c2b" stroke="#3b5268">
+    <rect x="900" y="213" width="170" height="49" rx="8"/>
+    <rect x="900" y="275" width="170" height="49" rx="8"/>
+    <rect x="900" y="337" width="170" height="49" rx="8"/>
+  </g>
+  <g fill="#5fe4c1"><circle cx="920" cy="238" r="4"/><circle cx="920" cy="300" r="4"/><circle cx="920" cy="362" r="4"/></g>
+  <text x="937" y="244" class="mono">files</text>
+  <text x="937" y="306" class="mono">git</text>
+  <text x="937" y="368" class="mono">issues</text>
+  <text x="900" y="421" class="detail">Started on demand</text>
+  <path class="route" d="M240 231H263Q273 231 273 221V169Q273 159 283 159H324"/>
+  <path class="route" d="M240 299H263Q273 299 273 289Q273 279 283 279H324"/>
+  <path class="route" d="M790 159H878"/>
+  <path class="route" d="M790 279H878"/>
+  <path class="reply" d="M880 404H792"/>
+  <path class="reply" d="M326 404H242"/>
+</svg>
